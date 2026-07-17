@@ -1,0 +1,27 @@
+# Local / OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+*.tmp
+~$*
+
+# Large user drops (keep folders via .gitkeep)
+06-GSI-ROMs-Place-Here/*
+!06-GSI-ROMs-Place-Here/.gitkeep
+07-Stock-Firmware-Backup-Place-Here/*
+!07-Stock-Firmware-Backup-Place-Here/.gitkeep
+
+# Optional: don't re-commit original zips if you only need extracted tools
+# (uncomment if you want a smaller repo later)
+# 02-Odin/Odin3_v3.14.4.zip
+# 03-Platform-Tools/platform-tools-latest-windows.zip
+
+# Never commit private keys
+scripts/kek
+scripts/kek.pub
+*.pem
+id_rsa
+id_ed25519
+*_rsa
+*_ed25519
